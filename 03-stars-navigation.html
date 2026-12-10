@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navigating the Ocean by the Stars | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+      <h1>Navigating the Ocean by the Stars</h1>
+      <p>The open ocean is devoid of familiar landmarks — there is only water stretching to the horizon and the sky overhead. For mariners, the stars serve as a reliable coordinate system. Since antiquity, sailors have determined true north from the position of Polaris and established their geographical latitude from its altitude above the horizon as well as the rising and setting of constellations. Over time, precision angle-measuring instruments came to their aid — the astrolabe, the quadrant, and the sextant. Celestial coordinates were recorded on celestial globes, star charts, and in nautical almanacs, turning the night sky into a practical instrument ready for any situation. Today, exact positions are fixed by satellite and radio navigation systems. Yet celestial navigation has not been relegated to the past. It remains an essential backup when electronics fall silent, and a living reminder that the ocean still connects humanity directly with the cosmos — without intermediaries.</p>
+
+      <div class="card">
+        <h3>Astronomical Cheat Sheet</h3>
+        <p><strong>How to Find a Navigational Star</strong></p>
+        <p>Asterisms and constellations serve as visual guides. The distinctive outlines of these star groupings are easily recognizable in the night sky and act as pointers to locate specific stars.</p>
+      </div>
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+      <h1>伴星远航大洋</h1>
+      <p>开阔大洋没有我们熟悉的地标，目之所及只有延伸至地平线的海水与头顶的苍穹。对航海者而言，星辰就是一套可靠的坐标系统。自古以来，人们依靠北极星的方位判定正北方向，通过星体的地平高度、星座的升起与降落来确定地理纬度。后来，精密测角仪器应运而生：星盘、象限仪、六分仪。天球坐标被标注在天球仪、星图以及航海手册之上，将天空化为一套随时随地都可以使用的工具。如今，卫星与无线电导航系统能够确定精准坐标。但天文导航并未成为历史。当电子设备失效时，它仍是备用手段，也时刻提醒着我们：大洋始终将人类与宇宙直接相连，无需任何中间媒介。</p>
+
+      <div class="card">
+        <h3>天文小指南</h3>
+        <p><strong>如何找到导航星？</strong></p>
+        <p>我们以星群与星座作为参照。夜空中很容易辨认出群星构成的独特轮廓，以此作为寻找导航星的标识。</p>
+      </div>
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

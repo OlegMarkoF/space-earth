@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>When the Mountains Were a Sea | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>When the Mountains Were a Sea</h1>
+      <p>The Valley of Ammonites along the Belaya River is a unique natural monument in Adygea. Carving its way through the bedrock, the river has exposed the remains of ancient marine life — ammonites and belemnites. Yet how did these creatures end up on mountain peaks? The Caucasus Mountains formed on the site of the ancient Tethys Ocean roughly 25 million years ago, when two tectonic plates — the Arabian and Eurasian plates — collided. During this collision, seafloor rocks were compressed into folds, thrusting up a mountain range. Other major mountain systems across the world, from the Himalayas to the Cordilleras, formed in much the same way. Almost anywhere high in the mountains where ancient sedimentary rocks are exposed, one can find fossils of marine organisms from various geological epochs. Here, visitors can discover which ancient organisms can be found in the mountains of the Caucasus, the Urals, and Crimea.</p>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>昔日沧海，今朝山峦</h1>
+      <p>沿别拉亚河河谷分布的菊石谷，是阿迪格共和国一处独特自然遗迹。河水不断侵蚀山体岩石，掘出大量远古海洋生物化石 —— 菊石与箭石。那这些海洋生物的遗骸为何会出现在高山之巅？高加索山脉所在地曾是古特提斯洋，约2500万年前，阿拉伯板块与欧亚板块发生碰撞，海底岩层受挤压褶皱隆起，形成这条巨大山系。从喜马拉雅山脉到科迪勒拉山系，全球其余众多山脉也以同样方式形成。几乎所有高山出露古老沉积岩的位置，都能够找到不同地质时代海洋生物化石。在这里参观者可以了解，在高加索、乌拉尔以及克里米亚山地能够见到哪些远古生物。</p>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

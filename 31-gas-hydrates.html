@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gas Hydrates | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>Gas Hydrates</h1>
+      <p>Gas hydrates are solid crystalline compounds (clathrates) formed under conditions of high pressure and low temperature. Methane molecules are trapped and held by physical forces within cages of a crystal lattice formed by water molecules. In appearance, these structures resemble ice or compressed snow that can be ignited, producing the striking sight of burning gas hydrate. A single cubic metre (1 m³) of gas hydrate can hold up to 164 m³ of methane gas.</p>
+      <p>In nature, gas hydrates form beneath seafloor sediments at water depths of 100–1,000 metres and within permafrost zones on land. More than 200 gas hydrate accumulations have been identified across Russia’s seas — occurring in virtually all of them except the Baltic Sea and the Sea of Azov. Lake Baikal is the only freshwater body in the world where these compounds form within bottom sediments.</p>
+      <p>An estimated 6.4 trillion tonnes of methane is locked within marine methane clathrate deposits, representing a potential energy resource.</p>
+      <p>Gas hydrate formations are highly sensitive to changes in ambient conditions — such as temperature, pressure, and salinity — which can trigger their dissociation and release vast volumes of gas. This irreversible process can lead to catastrophic consequences, including submarine landslides, methane blowouts during drilling, fires, and industrial accidents, as well as amplifying the greenhouse effect.</p>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>天然气水合物</h1>
+      <p>天然气水合物是在高压、低温条件下形成的固态晶体笼形包合物。甲烷分子依靠物理作用力被包裹在水分子构成的晶格空腔内部。外观类似冰块或者压实的雪，可以被点燃，能够观察到水合物燃烧的奇特现象。1立方米天然气水合物中可含有高达164立方米甲烷。</p>
+      <p>在自然条件下，天然气水合物形成于海床沉积物之下100–1000米深处以及陆上多年冻土区。在俄罗斯海域已发现200多处天然气水合物聚集。除波罗的海和亚速海外，俄罗斯几乎所有海域都发现了它们。贝加尔湖是世界上唯一在沉积物中形成此类化合物的淡水水体。</p>
+      <p>据估计，海洋甲烷包合物沉积物中蕴藏着约6.4万亿吨甲烷，可作为燃料资源使用。</p>
+      <p>天然气水合物对外部条件变化（温度、压力、盐度等）十分敏感，环境改变会造成水合物分解，释放出巨量气体。该不可逆过程会引发灾难性后果，例如海底滑坡、钻探作业时甲烷喷溢、火灾与事故，同时还会加剧温室效应。</p>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Black Smoker: Mechanism of Action | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>Black Smoker: Mechanism of Action</h1>
+      <p>Black smokers are high-temperature hydrothermal vents operating in tectonically and volcanically active zones of the ocean floor. Their superheated fluids are the product of complex interactions among seawater, oceanic crust rocks, and magmatic fluids.</p>
+      <p>Hydrothermal deposits consist predominantly of sulphides. Mineral crystallization and their zonal distribution are governed by the thermal gradient:</p>
+      <ul>
+        <li><strong>300–350 °C</strong> – copper sulphides: chalcopyrite (CuFeS₂), bornite (Cu₃FeS₄), isocubanite (CuFe₂S₃)</li>
+        <li><strong>250–300 °C</strong> – iron sulphides: pyrite (FeS₂), marcasite (FeS₂), pyrrhotite (FeₙSₙ₊₁)</li>
+        <li><strong>200–250 °C</strong> – zinc sulphides: sphalerite (ZnS), wurtzite (ZnS)</li>
+      </ul>
+      <p>Sulphates, amorphous silica (opal), silicates, and iron and manganese oxides contribute to the cementation of these hydrothermal deposits.</p>
+      <p>Fluid composition is controlled by the host rock through which seawater circulates within the crust. In basalt-hosted systems, deposits are enriched in copper and iron; in peridotite-hosted systems, in nickel and cobalt; and in rhyolite–dacite-hosted systems, in zinc, lead, barite, gold, and silver.</p>
+      <p>At the discharge sites where these hot vents empty into bottom waters, intricate edifices crowned with chimneys form. The ‘black smoke’ billowing from them consists of hydrothermal fluids laden with suspended mineral particulates.</p>
+      <p>The morphology of hydrothermal edifices depends on the evolutionary stage of the hydrothermal system:</p>
+      <ul>
+        <li>A single chimney or a cluster of chimneys</li>
+        <li>Sulphide mounds crowned with chimneys</li>
+        <li>Smoking craters</li>
+      </ul>
+      <p>Height: up to 70–100 m<br>Diameter: up to 200 m<br>Vertical rise of ‘black smoke’: 200–300 m<br>Horizontal dispersion of the particle plume: up to several kilometres</p>
+      <p>The lifespan of a black smoker spans tens to hundreds of years, with periods of vigorous venting alternating with dormant phases.</p>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>黑烟囱：作用原理</h1>
+      <p>黑烟囱是发育于大洋海底构造‑火山活跃带的高温热液喷口。喷口的高温热液流体，是海水、大洋地壳岩石与岩浆挥发分流体发生复杂相互作用的产物。</p>
+      <p>热液沉积物主要由硫化物构成。矿物结晶及其分带分布取决于温度梯度：</p>
+      <ul>
+        <li><strong>300‑350 ℃</strong> — 铜的硫化物：黄铜矿 CuFeS₂、斑铜矿 Cu₃FeS₄、等轴古巴矿 CuFe₂S₃</li>
+        <li><strong>250‑300 ℃</strong> — 铁的硫化物：黄铁矿 FeS₂、白铁矿 FeS₂、磁黄铁矿 FeₙSₙ₊₁</li>
+        <li><strong>200‑250 ℃</strong> — 锌的硫化物：闪锌矿 ZnS、纤锌矿 ZnS</li>
+      </ul>
+      <p>硫酸盐、非晶质二氧化硅（蛋白石）、硅酸盐、铁锰氧化物参与热液沉积物的胶结作用。</p>
+      <p>流体成分受地壳中水循环流经的围岩所影响。基底为玄武岩的区域，沉积物富集铜、铁；基底为橄榄岩的区域，富集镍、钴；基底为流纹英安岩的区域，富集锌、铅、重晶石、金、银。</p>
+      <p>高温热液喷口向大洋底层水体排泄流体的位置，会形成形态奇特、顶端布满喷管的地质构造。喷管涌出的 “黑烟”，就是饱含矿物悬浮颗粒的热液流体。</p>
+      <p>热液构造形态取决于热液系统的演化阶段：</p>
+      <ul>
+        <li>单一烟囱或烟囱群</li>
+        <li>顶部带有烟囱的丘状体</li>
+        <li>冒烟的火山口</li>
+      </ul>
+      <p>高度：可达70‑100米<br>直径：可达200米<br>“黑烟”喷射扩散距离：200-300米<br>悬浮颗粒云水平扩散范围：可达数千米</p>
+      <p>黑烟囱的寿命可达数十年至数百年，活跃期与休眠消亡期交替出现。</p>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

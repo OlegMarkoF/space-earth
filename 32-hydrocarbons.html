@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hydrocarbons in the Ocean | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>Hydrocarbons in the Ocean</h1>
+      <p>Hydrocarbons play a fundamental role in human civilization. In the modern world, they serve as the primary source of energy for vital infrastructure and transport. Thousands of everyday items are manufactured from hydrocarbons. Yet our reliance on them poses serious environmental risks.</p>
+      <p>Every hydrocarbon deposit is unique and reflects the complex history of geological processes that led to its formation. Host rock characteristics, the type and depositional environment of the source organic matter, burial depth and maturation temperature, hydrocarbon migration pathways, trap geometry, and cap-rock integrity all govern the composition and properties of the resulting hydrocarbons.</p>
+      <p>One of the most promising frontiers for the exploration and development of new hydrocarbon fields is the continental shelf of the World Ocean. Offshore fields already account for roughly 30% of global oil and gas production. Water depth, hydrometeorological conditions, remoteness from onshore infrastructure, and the physicochemical properties of seawater create demanding operational conditions.</p>
+
+      <div class="card">
+        <h3>Pilot Drilling</h3>
+        <p>Geological exploration encompasses surface mapping, detailed geological surveys, and seismic profiling. The drilling of wildcat and appraisal wells is the final stage. Core samples are extracted to analyse physical properties and petroleum potential. Offshore pilot drilling is carried out by specialized vessels. The flagship of Russia’s geotechnical fleet is the research vessel <em>Bavenit</em>, equipped with a 26-metre derrick and dynamic positioning system. It drills boreholes to depths of up to 600 m below the seabed in water depths ranging from 10 to 1,500 m.</p>
+      </div>
+
+      <div class="card">
+        <h3>Offshore Drilling and Production Platforms</h3>
+        <p>Platforms may be fixed or mobile. They are equipped with facilities for drilling and extracting hydrocarbons, as well as for exporting the produced raw materials ashore. On the platform, crude oil undergoes primary separation before being transported to shore or a refinery via pipeline or shuttle tanker.</p>
+      </div>
+
+      <div class="card">
+        <h3>Subsea Production System</h3>
+        <p>Subsea production systems make it possible to extract natural gas beneath sea ice. The system comprises seabed wells fitted with subsea Christmas trees, control systems, and gas-gathering flowlines. Gas flows to a subsea manifold and is subsequently exported via a trunk pipeline to an onshore gas processing plant.</p>
+      </div>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>海洋中的碳氢化合物</h1>
+      <p>碳氢化合物对人类社会有着根本性意义。在现代世界，它是保障生活运转与社会运行的主要能源。碳氢化合物为原料可以生产成千上万种产品。但人类对碳氢化合物的依赖，也带来严峻的生态风险。</p>
+      <p>每一处碳氢化合物矿藏都是独一无二的，记录着促成矿藏形成的复杂地质作用与地质事件。岩石特征、原始有机质的类型与堆积条件、有机质转化所处的深度与温度、碳氢化合物的运移路径、圈闭形态以及盖层质量，共同决定了生成油气的组分与性质。</p>
+      <p>世界大洋大陆架是勘探与开发新型碳氢化合物矿藏最具前景的区域之一。如今海洋油气田的产量约占全球油气开采总量的30%。海水深度、海洋水文气象条件、距离海岸基础设施的远近、海水理化性质，共同造就特殊作业环境。</p>
+
+      <div class="card">
+        <h3>先导钻探</h3>
+        <p>勘探工作包含地表填图、精细地质调查、沉积岩层地震勘探。钻取预探‑评价井与勘探井是勘探的最后阶段。作业过程中采集岩芯。大陆架先导钻探作业由专用船舶完成。俄罗斯地质工程船队的旗舰为“巴韦尼特”号科考船，船上配备26米钻塔与动力定位系统。该船可在10至1500米水深条件下钻探深达600米的井。</p>
+      </div>
+
+      <div class="card">
+        <h3>海上钻井平台</h3>
+        <p>分为固定式与移动式。平台配备碳氢化合物钻探开采设备，以及开采原料向岸上输送的配套设施。原油在平台完成初级分离，之后通过管道或者油轮输送至岸上或炼油厂。</p>
+      </div>
+
+      <div class="card">
+        <h3>海底开采成套系统</h3>
+        <p>该系统可实现冰层之下天然气开采。整套系统由布置在海底的钻井组成，井口装配海底采油树、控制系统、集气管道。钻井产出的天然气输送至汇管，再经由主输气管道输送至岸上天然气综合处理装置。</p>
+      </div>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

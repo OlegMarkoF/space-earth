@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submarine Volcanism | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>Submarine Volcanism</h1>
+      <ul>
+        <li>The most widespread form of volcanism on Earth. Roughly 75% of all volcanic activity occurs as deep-sea eruptions.</li>
+        <li>Around 43,000 submarine volcanoes have been mapped on modern bathymetric charts.</li>
+        <li>Throughout geological history, submarine volcanoes have shaped and reshaped the floor of the World Ocean, creating distinctive geological features across the seabed.</li>
+        <li>When the summits of submarine volcanoes rise above sea level, they emerge as volcanic islands.</li>
+        <li>Submarine eruptions play a vital role in transforming marine ecosystems, serving as potent sources of heat, dissolved gases, and diverse chemical elements.</li>
+        <li>Explosive eruptions or caldera collapses of submarine volcanoes can trigger colossal tsunami waves across the ocean surface.</li>
+      </ul>
+      <p>Submarine volcanic eruptions originate across diverse planetary tectonic settings:</p>
+      <ul>
+        <li><strong>In spreading centres</strong>, where lithospheric plates diverge and submarine effusions of basaltic lava occur along mid-ocean ridges.</li>
+        <li><strong>In subduction zones</strong>, where the descent of one lithospheric plate beneath another triggers partial melting of mantle rock and its ascent towards the surface.</li>
+        <li><strong>Above mantle plumes</strong> — hot, buoyant upwellings of material rising from the deep mantle towards the surface, manifesting as intense volcanism. Linear chains of volcanoes of progressively varying ages form as lithospheric plates drift over stationary mantle plumes.</li>
+      </ul>
+      <div class="card">
+        <h3>Pillow Lava</h3>
+        <p>The most common type of solidified lava on Earth, formed during submarine eruptions. Its characteristic features include a dark, striated glassy rind and steep-sided accumulations of rounded, pillow- or spheroid-shaped lobes. Upon contact with cold seawater (c. 2–4 °C), the outer surface of the lava flow quenches instantaneously, forming a thin crust of volcanic glass. Pressurized lava continuing to feed from within inflates this flexible crust into a rounded lobe (‘pillow’) measuring up to 1 metre across.</p>
+      </div>
+      <p><strong>Submarine volcanic eruptions are monitored remotely.</strong> Seismographs detect subterranean tremors, while hydrophones pick up the acoustic signals of underwater explosions. Satellites record sea-surface temperature anomalies, ash plumes, and floating rafts of pumice. Remotely operated vehicles descend to the crater vent to capture photographic and video footage, collect rock samples, and survey changes in seafloor topography.</p>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>海底火山活动</h1>
+      <ul>
+        <li>地球上分布最广的火山活动类型。约75%的火山活动表现为深海火山喷发。</li>
+        <li>现代地图上已标注约4.3万座海底火山。</li>
+        <li>在整个地质历史时期，海底火山塑造并不断改造世界大洋的洋底，造就各类独特的海底自然地貌。</li>
+        <li>海底火山的峰顶高出海面，便形成火山岛。</li>
+        <li>海底喷发对海洋生态系统演变起到重要作用，是热量、溶解气体与各类化学元素的强大来源。</li>
+        <li>海底火山发生爆炸式喷发或是火山口塌陷，会触发海面形成巨型海啸浪涛。</li>
+      </ul>
+      <p>海底火山喷发产生于不同的地球动力学环境：</p>
+      <ul>
+        <li><strong>扩张带</strong>：岩石圈板块相互分离，沿大洋中脊发生玄武质熔岩海底溢流；</li>
+        <li><strong>俯冲带</strong>：一块岩石圈板块俯冲到另一板块下方，物质发生熔融并向上运移至地表；</li>
+        <li><strong>地幔柱上方</strong>：来自地幔深部向上运动的高温物质垂直流，会引发剧烈火山活动。岩石圈板块在静止的地幔柱热点上方移动，就会形成年龄各不相同的线状火山链。</li>
+      </ul>
+      <div class="card">
+        <h3>枕状熔岩</h3>
+        <p>海底喷发所形成最常见的凝固熔岩。典型特征为：表面带有沟槽的暗色玻璃质外壳，大量呈“枕头”或球状、陡坡状的岩体堆叠聚集。熔岩流接触低温海水（约2‑4℃）时，表层瞬间冷却，形成薄薄的火山玻璃外壳。受压力持续涌入的熔岩撑破外壳，形成直径最大可达1米的圆形囊体（“枕体”）。</p>
+      </div>
+      <p><strong>对海底火山喷发采用远程监测手段。</strong>地震仪捕捉地下震动；水听器收录水下爆炸声响。卫星监测海面水温变化、火山灰羽流以及浮石漂浮岛。遥控水下机器人下潜至火山喷口，对喷发开展影像拍摄，采集岩石样品，测量海底地形变化。</p>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

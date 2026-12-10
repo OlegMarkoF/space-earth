@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Continental Shelf | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>Continental Shelf</h1>
+      <p>The continental shelf extends from the shoreline to the shelf break — the line where water depth increases abruptly, typically defined along the 200 m isobath. Submarine continental margins share their geological structures with the adjacent landmass, which governs the depth and width of the shelf, its submarine topography, and the diversity of mineral resources deposited there.</p>
+      <p>The continental shelf plays a vital role in conserving marine ecosystems and sustaining biodiversity. Its waters rank among the most biologically productive zones of the World Ocean and are extensively utilized for fisheries and the harvesting of marine living resources.</p>
+      <p>For coastal states, the continental shelf holds immense strategic and economic significance. The delimitation of sovereign rights over the continental shelf and the exploitation of its natural resources are governed by the rules of international law.</p>
+
+      <div class="card">
+        <h3>Australian Continental Shelf</h3>
+        <p>Area: approximately 11 million km². Hosts over 80% of the nation’s natural gas resources and more than 95% of its crude oil reserves. Contains substantial solid mineral resources, including titanium–zirconium mineral sands and polymetallic nodules. Supports intensive commercial fisheries. Encompasses the unique ecosystem of the Great Barrier Reef.</p>
+      </div>
+      <div class="card">
+        <h3>Continental Shelves of the Americas</h3>
+        <p>Area: approximately 6 million km² across North America and around 2.2 million km² across South America. Hosts major hydrocarbon reserves and substantial solid mineral resources. Ranks among the world’s most productive marine fishing grounds.</p>
+      </div>
+      <div class="card">
+        <h3>African Continental Margin</h3>
+        <p>Area: approximately 1 million km². Features a narrow continental shelf. Hosts substantial reserves of crude oil and natural gas. Contains the world’s largest phosphorite belt (c. 50% of global reserves). Alluvial beach placer deposits rich in diamonds, titanium minerals, and zirconium.</p>
+      </div>
+      <div class="card">
+        <h3>Eurasian Continental Shelf</h3>
+        <p>Area: approximately 9.38 million km². Possesses the largest continental shelf area in the world, including the world’s widest shelf (up to 1,500 km) — the Siberian Shelf in the Arctic Ocean. Ranks among the planet’s richest mineral-resource zones. Accounts for up to 92% of global commercial fisheries and marine harvesting.</p>
+      </div>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>大陆架</h1>
+      <p>大陆架区从海岸延伸至深度急剧增加线。其外部边界通常沿200米等深线划定。大陆的水下边缘与相邻陆地具有共同的地质构造。这决定了大陆架的水深、宽度、海底地貌特征，以及此处赋存矿产资源的种类。</p>
+      <p>大陆架对于维护海洋生态系统、保护生物多样性意义重大。大陆架海域属于世界大洋生产力最高的区域，被广泛用于渔业捕捞与海洋生物采捕。</p>
+      <p>对于沿海国家而言，大陆架具备极高的战略与经济价值。国际法相关准则规范各国对大陆架的权利划分以及自然资源开发利用。</p>
+
+      <div class="card">
+        <h3>澳大利亚大陆架</h3>
+        <p>面积约1100万平方公里。集中了该国80%以上天然气资源与95%以上石油储量。蕴藏大量固体矿产。工业化渔业与海产品捕捞核心区域。大堡礁这一独特生态系统分布于此。</p>
+      </div>
+      <div class="card">
+        <h3>美洲大陆架</h3>
+        <p>北美洲约600万平方千米，南美洲约220万平方千米。富集规模巨大的碳氢化合物储量。固体矿产储量可观。全球海洋渔业生产力最高的海域之一。</p>
+      </div>
+      <div class="card">
+        <h3>非洲大陆边缘</h3>
+        <p>面积约100万平方千米。大陆架狭窄。石油、天然气储量丰富。拥有全球规模最大的磷块岩矿带（约占全球储量50%）。海滩冲积沉积物富含金刚石、钛、锆。</p>
+      </div>
+      <div class="card">
+        <h3>欧亚大陆架</h3>
+        <p>面积约938万平方千米。全球大陆架面积最大。北冰洋西伯利亚大陆架为世界最宽阔大陆架，宽度可达1500千米。全球矿产资源最富集区域之一。海产品工业化捕捞产量占全球92%。</p>
+      </div>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

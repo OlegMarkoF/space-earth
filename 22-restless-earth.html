@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restless Earth | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>Restless Earth</h1>
+      <p>A submarine earthquake is one of the most destructive natural hazards caused by subterranean tremors and ground shaking.</p>
+      <p>The epicentres of these earthquakes lie beneath the seabed and are linked to the shifting of lithospheric plates and powerful eruptions of submarine volcanoes.</p>
+      <p>Submarine earthquakes trigger sudden, violent surface water disturbances (seaquakes), ground deformation along the coastal zone, and both coastal and submarine landslides.</p>
+      <p>Abrupt displacement of the seafloor generates tsunamis — waves that shoal and gain tremendous height in shallow waters, posing a severe threat to port infrastructure and coastal settlements.</p>
+      <ul>
+        <li>Roughly one million earthquakes are recorded on Earth each year, the vast majority of which are barely perceptible.</li>
+        <li>Approximately 80% of all submarine earthquakes occur within the Pacific Ocean basin.</li>
+        <li>On average, an earthquake lasts for about one minute.</li>
+        <li>The longest-lasting earthquake ever recorded occurred in the Indian Ocean in 2010, persisting for 10 minutes.</li>
+        <li>Throughout the history of instrumental observation, the highest recorded propagation speed of seismic waves has reached 360 km/h.</li>
+        <li>The deepest seismic tremors known to science were recorded at a depth of 750 km.</li>
+        <li>Japan and Chile are regarded as the most seismically active countries on the planet.</li>
+      </ul>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>不平静的地球</h1>
+      <p>海底地震是破坏力最强的自然灾害之一，由地下冲击以及地表震动引发。</p>
+      <p>这类地震的震中位于海底，成因和岩石圈板块错动、海底火山剧烈喷发相关。</p>
+      <p>海底地震会造成海面突发剧烈震荡（海震），引发海岸带地表破坏，诱发海岸与海底斜坡滑坡。</p>
+      <p>海底地形急剧改变会催生海啸；海浪抵达浅水区时高度会急剧抬升，对港口设施与居民点构成巨大威胁。</p>
+      <ul>
+        <li>全球每年记录约100万次地震，其中绝大多数几乎无法被人感知。</li>
+        <li>大约80%的海底地震发生在太平洋海域。</li>
+        <li>地震的平均活跃持续时间为一分钟。</li>
+        <li>有记录以来持续时间最长的地震于2010年发生在印度洋，持续了10分钟。</li>
+        <li>在整个观测史上，地下波的最大速度达到360公里/小时。</li>
+        <li>科学界已知最深的地下震动发生在750千米深处。</li>
+        <li>日本与智利被视作全球地震风险最高的国家。</li>
+      </ul>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

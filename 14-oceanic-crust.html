@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cross-Section of Oceanic Crust | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>Cross-Section of Oceanic Crust</h1>
+      <p>Oceanic crust is generated along the axes of mid-ocean ridges, where lithospheric plates diverge and magma wells up to the surface, solidifying to form a thin basaltic crust. At the centre of Earth lies a colossal heat engine — the superheated core. Heat radiated from the core warms the rocks of the mantle. In its upper layer, the asthenosphere, these rocks melt into magma. Deeper, hotter material rises towards the crust, cools, sinks back into the depths, and is reheated — generating convection currents. Dragging the lithospheric plates along with them, these currents stretch and compress the Earth’s crust. Where plates diverge, oceanic ridges and rift valleys emerge. Where they converge, earthquakes occur, mountains rise, volcanoes erupt, and deep-sea trenches form.</p>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>大洋地壳剖面</h1>
+      <p>大洋地壳诞生于大洋中脊轴部，岩石圈板块在此处向两侧分离，岩浆涌出地表冷却凝固，形成薄薄的玄武岩地壳。地球中心有一个巨大的热发生器——炽热的地核。地核释放的热量加热地幔岩石。岩石在软流层（地幔上层）发生熔融，转化为岩浆。温度更高的下层物质向地壳上升，冷却后再度下沉至深处，重新受热，由此产生地幔对流。对流运动带动岩石圈板块，对地壳产生拉伸与挤压作用。板块相互分离的位置，形成大洋中脊与裂谷谷地；板块相互碰撞的位置，则会发生地震、隆起山脉、火山喷发，同时生成深海海沟。</p>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

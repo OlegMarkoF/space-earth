@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>When the Ice Melts | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>When the Ice Melts</h1>
+      <p>If all the ice currently on land — mountain glaciers and the Greenland and Antarctic ice sheets — were to melt completely, global sea level would rise by roughly 65–70 metres. The planet’s coastlines would change beyond recognition. Vast expanses of low-lying land would be submerged, and many modern cities would be wholly or partially inundated. The sea would swallow substantial parts of the Netherlands, Denmark, Bangladesh, and Florida. Kaliningrad, St. Petersburg, London, Amsterdam, Venice, New York, Miami, Alexandria, Shanghai, and Bangkok would all be severely affected.</p>
+      <p>The world map would not be the only thing to change. Seawater would intrude far up river valleys, salinizing soils and groundwater, while many coastal ecosystems would vanish. Hundreds of millions of people would be forced to relocate to higher ground. However, such melting cannot occur within a few decades: the complete disappearance of the largest ice sheets would take many centuries or even millennia, even under extreme warming.</p>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>冰川消融之时</h1>
+      <p>倘若如今陆地上全部冰川——山地冰川、格陵兰冰盖与南极冰盖全部融化，全球海平面将上升约65‑70米。地球的海岸线将变得面目全非。大片平原被海水淹没，大量现代城市将全部或部分沉入水下。荷兰、丹麦、孟加拉国、佛罗里达州大片土地会被海洋吞噬。加里宁格勒、圣彼得堡、伦敦、阿姆斯特丹、威尼斯、纽约、迈阿密、亚历山大、上海、曼谷都将遭受严重影响。</p>
+      <p>发生改变的不只是世界地图。海水将沿河谷向内陆倒灌，造成土壤与地下水盐化，众多沿海生态系统消亡。数亿人口将不得不迁往地势更高的地区。但全部冰川消融不会在短短几十年内发生：即便全球大幅升温，巨型冰盖完全消融，也需要数百年乃至数千年时间。</p>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

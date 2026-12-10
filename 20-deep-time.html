@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deep Time: Earth’s Clock | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+      <h1>Deep Time: Earth’s Clock</h1>
+      <p>Imagine compressing the entire history of Earth onto the face of a 12-hour clock. The countdown begins with the formation of the planet; life emerges within the first few hours, dinosaurs appear towards evening, and humankind arrives just seconds before midnight.</p>
+      <p>To measure geological time, scientists determine the decay rates of radioactive isotopes within minerals, examine the stratigraphy of rock layers, and identify the fossilized remains of ancient organisms. From these findings, geologists have constructed the geological time scale — a framework chronicling Earth’s history and dividing it into hierarchical intervals: eons, eras, periods, and shorter subdivisions.</p>
+      <p>In geological terms, humanity appeared only a moment ago. Yet even within this fleeting instant, we have learned to read the pages of the geological record and reconstruct events from the distant past.</p>
+    </article>
+    <article class="lang-content" data-lang="zh">
+      <h1>地球的时间</h1>
+      <p>试想，倘若将地球的全部历史浓缩到钟表表盘之上。计时起点为地球的诞生：生命在最初的几个小时便已出现，恐龙登场时已接近日暮，而人类则诞生于午夜来临前的短短数秒。</p>
+      <p>为确定地质时间，科学家测定矿物内部放射性同位素的衰变速率，研究岩层的赋存特征，并鉴别古生物化石遗迹。基于上述研究成果构建了地质年代表，该体系还原地球历史，并将其划分为层级递进的时间单元：宙、代、纪以及更短的时间单位。</p>
+      <p>以地质尺度来看，人类的出现距今不过转瞬。但即便在这极其短暂的时光里，人类已经学会解读地质史册，还原远古发生的各类事件。</p>
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Life of Stone | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>Life of Stone</h1>
+      <p>Rocks undergo a remarkable cycle of transformation. Over millions of years, nature continually creates and reshapes them. It all begins deep within Earth’s interior, where magma is generated. This incandescent, gas-rich silicate melt either crystallizes within the crust or extrudes onto Earth’s surface and solidifies, forming igneous rocks — the primary rocks of our planet. Thus begins the rock cycle.</p>
+      <p>Countless surface processes weather and break down existing rocks. The resulting detritus is transported, deposited, compacted, cemented, and recrystallized, giving rise to a diverse array of sedimentary rocks.</p>
+      <p>Earth’s tectonic activity also drives the alteration of rocks. Transformations under intense heat, pressure, and chemically active deep-seated fluids produce the extraordinary group of metamorphic rocks.</p>
+      <p>Spanning hundreds of millions of years, this entire cycle links disparate geological processes into a single, continuous system. Every stone on Earth forms part of this chain of transformation and reflects the evolutionary history of our planet.</p>
+      <p>The finest details of the internal structure, mineral composition, and textural and structural characteristics of rocks and minerals remain hidden from the researcher’s unaided eye. To examine them, geologists prepare petrographic thin sections — wafer-thin slices of rock ground down to 0.03 mm. By studying these thin sections under a polarizing microscope, scientists determine the optical properties of minerals, their crystal habits, interrelationships, and crystallization sequence within the rock, as well as porosity, microfractures, and other features. To investigate opaque ore minerals, researchers use polished sections — polished slabs of arbitrary thickness examined under reflected light.</p>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>岩石的生命</h1>
+      <p>岩石经历着奇妙的转化循环。大自然历经数百万年不断造就并改造岩石。一切始于地球内部，岩浆在此生成。富含气体的炽热硅酸盐熔融体，或在地壳内部结晶，或涌出地表冷却凝固，由此形成岩浆岩。岩浆岩是地球上最原始的岩石类型，转化循环由此开始。</p>
+      <p>地球表面的各类外力作用破坏原有岩石。破碎后的物质经过搬运、沉积、压实、胶结、结晶，形成种类繁多的沉积岩。</p>
+      <p>地球构造运动同样会引起岩石发生改变。岩石在高温、高压以及深部流体的作用下发生变质，由此产生奇特的变质岩类。</p>
+      <p>整个循环历时数亿年，将各类地质过程融为一体。地球上每一块岩石都是这一演变链条中的一环，记录着地球的演化历史。</p>
+      <p>岩石与矿物内部细微构造、矿物成分以及结构构造特征，肉眼无法直接观察。为开展研究，科研人员制作岩石学薄片 —— 厚度仅0.03毫米的岩石切片。在偏光显微镜下观察薄片，科学家可以测定矿物光学性质、矿物形态、矿物间接触关系、岩石内矿物结晶顺序、孔隙度、微裂隙以及其他各项参数。研究不透明金属矿物时，则使用光片：经过抛光、厚度不限的岩片，在反射光条件下进行观测。</p>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atlas of the Universe | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+      <h1>Atlas of the Universe</h1>
+      <p>The Universe is organized as a complex system of nested scales. Each successive structural level exceeds the previous one by orders of magnitude. Objects that are vast on one scale become ordinary components of the system on the next. The formation and evolution of cosmic structures are governed by fundamental physical laws, the interaction of matter and energy, and processes operating across diverse spatial and temporal scales. This hierarchy reflects the evolution of the Universe, driven by cosmic expansion and gravitational collapse over approximately 13.8 billion years.</p>
+      <p>Earth is part of this complex system. Without a cosmic context, the history of our planet remains local and incomplete. Only on the scale of the Universe can we find an explanation for the entire chain of conditions that enabled Earth to exist — and pinpoint its exact address in an infinite cosmos.</p>
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+      <h1>宇宙图集</h1>
+      <p>宇宙是由层层嵌套尺度构成的复杂系统。每一级后续结构层级，在规模上都远超上一级。在某一层级尺度下堪称宏大的天体，到了更高层级，就只是系统中普通的组成部分。各类结构的形成与演化由基础物理定律、物质与能量的相互作用，以及发生在不同时空尺度下的各类过程所决定。这套层级体系反映了宇宙的演化历程，这一演化源于约138亿年间的宇宙膨胀与引力坍缩。</p>
+      <p>地球正是这套复杂系统的组成部分。脱离宇宙的大背景，这颗星球的历史就只是局部、不完整的片段。只有置于宇宙的宏大尺度之下，才能够完整解释造就地球得以存在的一系列条件，确定它在无垠宇宙之中的确切位置。</p>
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

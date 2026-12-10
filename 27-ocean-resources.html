@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diversity of Ocean Floor Resources | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>Diversity of Ocean Floor Resources</h1>
+      <p>The floor of the World Ocean contains fuel, metallic, and non-metallic mineral resources distributed across continental shelves, slopes, seamounts, and abyssal plains. Their composition and mode of occurrence depend on water depth and local geological structure.</p>
+      <div class="card">
+        <h3>Continental Shelf</h3>
+        <p>The submerged extension of a continent reaching depths of around 200 metres. This zone hosts hydrocarbons, phosphorites, and placer deposits of tin, gold, titanomagnetite, and wolframite. Unconsolidated shallow-water clastic sediments are extracted for use as construction aggregates.</p>
+      </div>
+      <div class="card">
+        <h3>Abyssal Basins</h3>
+        <p>Extensive, flat expanses of the ocean floor at depths of up to 6,000 metres, punctuated by seamounts and flat-topped guyots. This is the primary accumulation zone for polymetallic (ferromanganese) nodules and cobalt-rich ferromanganese crusts — key sources of manganese, cobalt, nickel, copper, platinum, tungsten, molybdenum, and light rare-earth elements.</p>
+      </div>
+      <div class="card">
+        <h3>Mid-Ocean Ridges</h3>
+        <p>A continuous global system of submarine mountain ranges extending for over 70,000 km. These ridges span 200–2,000 km in width, with relative relief ranging from 1,000 m to 5,000 m. At hydrothermal vent discharge sites, mineral edifices rich in sulphides, iron and manganese oxides, sulphates, and silicates form.</p>
+      </div>
+      <div class="card">
+        <h3>Transition Zone: Island Arcs</h3>
+        <p>The tectonically active transition zone between continent and ocean, characterized by deep-sea trenches and intense volcanism. These volcanic islands typically host deposits of native sulphur and volcanogenic rocks.</p>
+      </div>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>大洋海底的多样资源</h1>
+      <p>世界大洋海底蕴藏燃料、金属矿产与非金属矿产，分布于大陆架、大陆坡、海底山脉以及深海平原。矿产成分与赋存条件取决于所在区域的水深与地质构造。</p>
+      <div class="card">
+        <h3>大陆架区</h3>
+        <p>大陆向水下的延伸部分，水深可达约200米。这里发现有碳氢化合物、磷块岩，以及锡、金、钛磁铁矿、黑钨矿砂矿。浅海松散碎屑岩可用作建筑材料。</p>
+      </div>
+      <div class="card">
+        <h3>深海海盆</h3>
+        <p>大洋底部广阔的平坦区域，深度可达6000米，伴有海底山脉和平顶海山。该区域富集铁‑锰结核与钴锰结壳，是锰、钴、镍、铜、铂、钨、钼以及轻稀土元素的资源来源。</p>
+      </div>
+      <div class="card">
+        <h3>大洋中脊</h3>
+        <p>全球性山系构造，总长度超7万千米，宽度200‑2000千米，相对高差1000‑5000米。热液流体溢出的位置会形成地质堆积体，富含硫化物、铁锰氧化物、硫酸盐以及硅酸盐矿物。</p>
+      </div>
+      <div class="card">
+        <h3>过渡带、岛弧带</h3>
+        <p>由大陆向大洋过渡的活动地带，发育深海海沟，火山活动强烈。岛屿上赋存有自然硫矿床与火山成因岩层。</p>
+      </div>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

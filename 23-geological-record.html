@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geological Record | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>Geological Record</h1>
+      <p>Earth’s history is written in the planet’s geological record. The pages of this book of stone were formed over billions of years through the deposition of rock strata. The minerals and fossils preserved within them serve as the ‘letters’ upon these pages. Deciphering them helps scientists reconstruct our planet’s past and understand the natural processes that have shaped the face of Earth.</p>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>地质史册</h1>
+      <p>地球的历史镌刻在这颗行星的地质史册之中。这部岩石巨著的书页，是数十亿年间层层堆积形成的岩层。岩层中封存的矿物与化石，便是史册书页上的“文字”。解读这些“文字”，能够还原地球的过往，帮助我们理解塑造地球面貌的各类自然过程。</p>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

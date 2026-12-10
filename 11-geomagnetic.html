@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Earth’s Geomagnetic Field | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+      <h1>Earth’s Geomagnetic Field</h1>
+      <p>Earth is the only terrestrial planet surrounded by a powerful magnetosphere that shields it from the harmful effects of the solar wind and cosmic radiation. This magnetosphere is sustained by the geomagnetic field generated deep within Earth’s core. Fluid motion in the liquid outer core drives circulating electric currents, which in turn generate a time-varying, dipolar magnetic field. Studying the geomagnetic field provides vital insights into processes occurring within Earth’s core and upper mantle, while the field itself serves as an essential aid to navigation and orientation.</p>
+      <p>Conditions and fluctuations within the near-Earth space environment are known as space weather. Scientists continuously monitor solar flares, solar wind speed, and the likelihood of geomagnetic and solar radiation storms. These forecasts help mitigate disruptions to satellite systems, radio communications, power grids, and even oil and gas pipelines.</p>
+      <p>Under the influence of solar radiation and cosmic rays, a region rich in electrically charged particles — the ionosphere — forms in Earth’s upper atmosphere. The ionosphere plays a crucial role in enabling long-distance radio communication. When charged particles from the solar wind interact with the rarefied gases of the ionosphere, they trigger the emission of photons at various wavelengths, a phenomenon we observe as the aurora.</p>
+
+      <h2>The Geomagnetic Field in Brief</h2>
+      <ol>
+        <li>Earth’s magnetic field emerged roughly 4.2 billion years ago.</li>
+        <li>The magnetosphere extends 10–12 Earth radii (c. 70,000 km) on the dayside and approximately 40 Earth radii on the nightside.</li>
+        <li>The magnetic axis is tilted at 10–12° relative to Earth’s rotational axis, and the magnetic poles currently lie 2,000–3,000 km away from the geographic poles.</li>
+        <li>Physically, the south magnetic pole is located in the Northern Hemisphere, while the north magnetic pole lies in the Southern Hemisphere; the two poles drift independently of one another.</li>
+        <li>Earth’s magnetic field reverses polarity roughly once every 250,000 years, and the next geomagnetic reversal could occur within the coming 2,000 years.</li>
+        <li>The angle between the magnetic and geographic meridians is called magnetic declination; it indicates the discrepancy between a compass reading and true north.</li>
+        <li>Earth’s magnetic field lines are not parallel to its surface; the vertical angle formed between the field lines and the horizontal plane — causing a compass needle to dip — is known as magnetic inclination (or magnetic dip), and at the magnetic poles, the needle stands vertically.</li>
+        <li>The intensity of Earth’s magnetic field ranges from 25 to 65 µT (microteslas) — more than 15 times weaker than a typical small souvenir fridge magnet.</li>
+      </ol>
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+      <h1>地球地磁场</h1>
+      <p>地球是类地行星中唯一拥有强大磁层包裹的行星，磁层可以保护地球免受太阳风与宇宙辐射的毁灭性影响。磁层由地磁场形成，地磁场产生于地球内核。外地核内的物质对流搅动，形成环形电流，在环形电流作用下产生随时间不断变化的偶极磁场。对地磁场开展研究，能够帮助我们推断地球内核与上地幔内部发生的各类过程。地磁场被应用于导航与方位定位。</p>
+      <p>地球周边宇宙环境的状态及其变化称为空间天气。科学家持续监测太阳耀斑、太阳风风速，以及磁暴、辐射暴的发生概率。这些监测工作有助于预警卫星系统、无线电通信、电力系统乃至油气管道的运行故障。</p>
+      <p>在太阳辐射与宇宙射线作用下，地球高层大气形成充满带电粒子的区域 —— 电离层。电离层对保障远距离无线电通信起到至关重要的作用。太阳风粒子流与电离层稀薄气体相互作用，辐射出不同波长的光量子，这就是我们所见到的极光。</p>
+
+      <h2>地磁场要点简述</h2>
+      <ol>
+        <li>地球地磁场大约形成于42亿年前</li>
+        <li>磁层向阳面范围可达地球半径的10‑12倍（约70000千米），背阳面约为地球半径的40倍。</li>
+        <li>磁轴与地球自转轴夹角为10‑12°。目前地磁两极与地理两极的偏移距离可达2000‑3000千米。</li>
+        <li>地球北极区域是地磁南极，地球南极区域是地磁北极；两个磁极相互独立移动。</li>
+        <li>地球地磁场大约每25万年发生一次磁极倒转。下一次地磁场倒转有可能在未来2000年内发生。</li>
+        <li>地磁子午线与地理子午线之间的夹角称为磁偏角，它代表指南针读数与正北真实方向之间的偏差。</li>
+        <li>地球磁感线并不平行于地表。磁针在竖直平面内的偏转角称作磁倾角。在地磁极位置，磁针呈竖直状态。</li>
+        <li>地球磁场强度介于25‑65微特斯拉之间。对比参考：地球磁场比小型纪念品磁铁的磁场弱15倍以上。</li>
+      </ol>
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

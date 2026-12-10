@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Climate Over Recent Millennia | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>Climate Over Recent Millennia</h1>
+      <p>Throughout our planet’s history, the climate has never been uniform. Periods of global cooling, accompanied by the formation of continental ice sheets, have been recurring events. Cold-climate intervals lasting hundreds of millions of years, during which extensive continental ice sheets and glacial deposits formed, are termed glacial eras. Within these glacial eras, palaeoclimatologists distinguish ice ages lasting tens of millions of years, which in turn consist of glacial epochs — glaciations (glacials) — alternating with interglacials.</p>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>过去数千年间的气候</h1>
+      <p>地球历史上的气候并非一成不变。伴随大陆冰盖形成的寒冷期反复出现。持续数亿年、形成大规模大陆冰盖与相应沉积物的寒冷时期称为大冰期。大冰期中包含持续数千万年的冰期；冰期内部又分为冰阶（冰川扩张期）与间冰阶（冰川消退期），二者交替出现。</p>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

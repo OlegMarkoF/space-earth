@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratory of Space and Earth | Museum of the World Ocean</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+      <div class="section-label">Upper Deck</div>
+      <h1>Laboratory of Space and Earth</h1>
+      <blockquote class="quote">
+        We are not simply in the universe, we are part of it.
+        <cite>— Neil deGrasse Tyson</cite>
+      </blockquote>
+      <p>Welcome to the Upper Deck of our vessel of science, Planet Ocean — the Laboratory of Space and Earth! Here, we delve into the boundless expanses of the Universe to grasp the profound essence of Earth.</p>
+      <p>A journey through space and time will reveal the long path our planet has travelled. Getting to know our stellar neighbours will show us what Earth once was — and what lies ahead for it. We are entering a realm of continuous transformation: shifting gravitational and magnetic fields, moving lithospheric plates, and the boundary zones where ocean expanses, rock, and living matter meet.</p>
+      <p>The vast array of dynamic natural processes, global climate change, and the finite nature of mineral resources confront each of us with a difficult question: “What may I hope for?”</p>
+      <p>Recognize the uniqueness of our planet — which could rightfully be called Ocean — and ask yourself: how much do I truly know about it? What can I do to protect it?</p>
+      <div class="highlight">Let us learn more about our world and reflect on its future!</div>
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+      <div class="section-label">上甲板</div>
+      <h1>宇宙与地球实验室</h1>
+      <blockquote class="quote">
+        我们并非只是生活在宇宙之中，我们本身就是宇宙的一部分。
+        <cite>—— 尼尔・德格拉斯・泰森</cite>
+      </blockquote>
+      <p>欢迎来到我们“海洋星球号”科学船的上甲板，来到宇宙与地球实验室！在这里，我们将遨游浩瀚无垠的宇宙，探寻地球的内在本质。</p>
+      <p>这场跨越时间与空间的旅程，将向我们展现这颗星球所走过的漫长演化之路。认识地球的星际“邻居”，可以帮助我们了解地球的过往，预见它未来的命运。我们将走进一个持续不断变化的世界：引力场与磁场不停波动，岩石圈板块不断运动，大洋广阔水域的交界地带不断演化，星球的岩石物质与生命物质也始终处于演变之中。</p>
+      <p>纷繁多样的动态自然过程、全球气候变化、矿产资源的有限性，都向我们每一个人抛出了一道难以回答的问题：“我可以抱有何种希望？”</p>
+      <p>请感受我们这颗星球的独一无二 —— 它完全配得上“海洋星球” 这个名字。不妨问问自己：我对它究竟了解多少？为守护这颗星球，我又能做些什么？</p>
+      <div class="highlight">让我们进一步认识地球，思索它的未来！</div>
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

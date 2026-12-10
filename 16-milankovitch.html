@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milankovitch Cycles | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>Milankovitch Cycles</h1>
+      <p>Milankovitch cycles (named after the Serbian astrophysicist Milutin Milanković) are long-term variations in the amount of sunlight and solar radiation reaching Earth. To a large extent, these cycles explain natural climate change on Earth and play a major role in climatology and palaeoclimatology — particularly in research into global warming and the greenhouse effect. Nevertheless, owing to complex interactions among multiple factors and feedback mechanisms, equating climate shifts entirely with fluctuations in incoming solar energy is unwarranted and cannot serve as a sufficiently accurate model for reconstructing past and future climate processes.</p>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>米兰科维奇循环</h1>
+      <p>米兰科维奇循环（以塞尔维亚天体物理学家米卢廷・米兰科维奇命名），是漫长地质时期内到达地球的日照量与太阳辐射发生的周期性波动。米兰科维奇循环在很大程度上解释了地球发生的自然气候变化，在气候学与古气候学领域意义重大，多用于研究全球变暖和温室效应相关问题。但受各类复杂因素相互作用以及反馈机制影响，不能简单将气候变化完全等同于地球接收太阳能量的波动，该循环也不足以作为精准模型，用以复原过去以及预测未来气候演变过程。</p>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

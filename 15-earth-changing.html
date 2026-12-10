@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Earth — A Changing System | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+      <h1>Earth — A Changing System</h1>
+      <p>Our planet has traversed a long and remarkable journey spanning roughly 4.54 billion years. Once an incandescent sphere, its appearance gradually transformed: the Earth’s crust and primordial atmosphere formed, oceans emerged across its surface, and the earliest life forms appeared. Over millions of years, Earth has functioned as a dynamic, constantly evolving natural system in which all terrestrial spheres are intricately interconnected. The motion of lithospheric plates, volcanic activity, the substantial expansion of the ocean’s surface area, and climatic fluctuations continually reshape the planet and drive the evolution of life. Earth is like a vast book whose pages are perpetually rewritten by the forces of nature. Each geological epoch leaves its own imprint upon them, chronicling the extraordinary story of our world’s formation and evolution.</p>
+    </article>
+    <article class="lang-content" data-lang="zh">
+      <h1>地球——不断变化的系统</h1>
+      <p>我们的星球走过了约45.4亿年漫长而奇妙的演化历程。地球曾是一颗炽热的球体，之后样貌逐步发生改变：地壳与原始大气相继形成，地表出现海洋，最初的生命形态就此诞生。数百万年来，地球始终是一个充满活力、持续演变的自然系统，各个自然圈层紧密相连。岩石圈板块运动、火山活动、海洋面积的大幅扩张、气候的周期性波动，不断重塑着地球，也影响着生命的演化进程。地球如同一部巨著，它的书页在自然力量的作用下被反复改写。每一个地质时代都在此留下印记，诉说着我们这个星球形成与发展的奇妙故事。</p>
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

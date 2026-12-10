@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Earth–Moon Double Planet | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>The Earth–Moon Double Planet</h1>
+      <p>Today, the planets of the Solar System follow stable orbits, spaced far enough apart to avoid collisions. However, this has not always been the case. Collisions can — and do — occur when planetary systems are either very young or very old. Planets form through collisions: young stars are surrounded by discs of gas and dust particles that collide and accrete, coalescing into increasingly larger bodies. Our Earth is the product of countless such impacts, the last of which formed the Moon.</p>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>地月双行星</h1>
+      <p>如今太阳系内各大行星沿着稳定轨道运行，彼此之间保持足够距离，避免发生碰撞。但情况并非向来如此。当行星尚处于幼年阶段，或是演化到晚期，碰撞就有可能发生。行星本身就是通过碰撞形成的：年轻恒星被由气体与尘埃颗粒组成的圆盘所环绕，盘中物质不断碰撞、聚合，形成越来越大的物质团块。我们的地球正是无数次这类碰撞的产物，而最后一次大碰撞造就了月球。</p>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

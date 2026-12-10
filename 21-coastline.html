@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Along the Coastline | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>Along the Coastline</h1>
+      <p>Stretching for nearly 500,000 kilometres, the coastline of the World Ocean forms the natural boundary between marine waters and dry land. Coastal zones represent complex, dynamic systems classified as a distinct type of natural environment. The intricate pattern sculpted by countless gulfs and bays, peninsulas and headlands is continually reshaped by natural processes. Marine coasts are equally sensitive to anthropogenic impacts, which can trigger irreversible changes along the shoreline.</p>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>海岸地带</h1>
+      <p>全球大洋海岸线总长度接近50万千米，是海洋水体与陆地之间的天然分界。海岸带属于复杂且不断变化的系统，被划分为一类特殊的自然环境。由众多海湾、港湾、半岛与岬角构成的曲折岸线形态，会在各类自然作用的影响下持续发生改变。海岸同时对各类人为干扰十分敏感，人类活动会给海岸带来不可逆转的变化。</p>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

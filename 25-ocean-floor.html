@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Unique Topography of the Ocean Floor | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>The Unique Topography of the Ocean Floor</h1>
+      <p>The floor of the World Ocean is hidden from direct observation, meaning its structural features can only be studied through remote methods. Scientists employ multibeam echo-sounding and sonar surveys, gravimetric and magnetometric measurements, photographic and video imaging, deep-sea drilling, and satellite altimetry.</p>
+      <p>Modern bathymetric charts capture the structural and genetic complexity of the seabed, the diversity of its landforms, and the patterns of their spatial distribution and interrelationships. Yet high-resolution data have been acquired for only 25% of the global ocean floor.</p>
+      <p>One of the flagship programmes of the UN Decade of Ocean Science for Sustainable Development is the international Seabed 2030 project. This initiative aims to compile bathymetric survey data from expeditions across all nations to produce a comprehensive digital map of the World Ocean’s seafloor topography.</p>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>独一无二的大洋海底面貌</h1>
+      <p>世界大洋的海底无法直接观测，只能依靠各类遥感手段研究其构造特征。科学家使用多波束回声测深、声呐测绘、重力与磁力测量、影像拍摄记录、深海钻探以及卫星测高等技术开展研究。</p>
+      <p>现代海图能够体现海底构造与成因的复杂性、地貌形态的多样性，以及各类地貌的空间分布特征和相互关系。但目前仅获取了全球海底25%区域的精细探测数据。</p>
+      <p>联合国“海洋科学促进可持续发展十年”倡议的主要计划之一，是国际项目“海床2030”（Seabed 2030）。该项目旨在汇集所有国家考察队的海洋测深成果，以编制世界大洋底部地形的详细数字地图。</p>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>

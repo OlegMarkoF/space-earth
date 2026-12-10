@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deep and Superdeep Drilling | Space & Earth Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Space &amp; Earth Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <article class="lang-content active" data-lang="en">
+
+      <h1>Deep and Superdeep Drilling</h1>
+      <p>Modern knowledge of Earth’s interior relies on models derived from indirect geophysical methods — seismology, gravimetry, and magnetometry. Superdeep drilling provides a reliable way to verify the accuracy of these data. Boreholes exceeding 7 km in depth allow geologists to bring to the surface and examine rock samples from deep crustal layers, yielding direct empirical data on the physical properties and natural processes of the subsurface environment.</p>
+      <p>The ground-breaking scientific findings of superdeep drilling continue to reshape our understanding of the structure and composition of Earth’s crust, overturning long-standing theoretical models. At great depths, researchers have discovered over 20 species of ancient bacteria, zones enriched in rare metals, accumulations of hydrocarbons within crystalline basement rocks, and free mineralized water circulating through microfractures under immense pressure. Superdeep borehole drilling remains a formidable engineering challenge: operating under extreme temperatures, high pressures, and unpredictable mechanical loads demands the deployment of smart technologies alongside innovative materials and equipment.</p>
+      <p>The ocean depths preserve ‘records’ spanning millions of years of Earth’s natural history. Scientific ocean drilling has unlocked access to these stone archives, enabling researchers to study them and substantially revise our understanding of the evolution of Earth’s crust. Data recovered from these expeditions have established the age of ocean basins and elucidated the mechanisms of their formation. Scientists also discovered one of the largest and least explored ecosystems on Earth — the deep marine biosphere — a diverse community of microorganisms thriving hundreds of metres beneath the seafloor. Analyses of recovered sediment and rock cores have formed the foundation for reconstructing global climates over the past 100 million years.</p>
+      <p>Deep-sea drilling programmes unite international efforts to investigate the ocean floor. Core repositories housing geological samples recovered over more than 50 years remain open to researchers worldwide. Drilling into the seabed beneath several kilometres of water demands extraordinary engineering solutions, and collaboration among the world’s leading scientific institutions and engineering firms continues to overcome these formidable technological challenges.</p>
+
+    </article>
+
+    <article class="lang-content" data-lang="zh">
+
+      <h1>深海与超深钻探</h1>
+      <p>现代人类对地球内部的认知建立在各类模型之上，这些模型依靠地震、重力、磁力等间接探测手段获取数据。而验证上述数据可靠性的可靠手段便是超深钻探。深度超过7千米的钻井可以将构成地壳岩层的岩石样品提取至地表开展研究，获得地质环境物理性质与自然地质过程的真实一手资料。</p>
+      <p>钻探取得的独特科研成果，不断刷新人类对地壳构造与物质组分的认知，推翻部分既有理论模型。在地下深部，科学家发现了20余种远古细菌、稀有金属富集带、结晶岩中的碳氢化合物聚集带，还有在巨大压力下沿微裂隙循环流动的游离矿化水。超深井钻探属于高难度技术任务。作业环境面临极端温度、高压以及不可预判的机械载荷，需要应用智能技术，研发创新材料与装备。</p>
+      <p>深海之中保存着地球数百万年自然历史的“记录”。大洋海底科学钻探让人类得以接触这份岩石档案，开展研究，极大地更新了关于地球地壳演化的认知。科考航次取得的资料，证实了海盆的形成年代与生成机制。人类还由此发现规模最大、研究程度最低的生态系统之一 —— 大洋深部生物圈，这是生活在海底之下数百米深处的多样化微生物群落。岩芯样品的研究成果，成为复原过去一亿年间古气候状况的重要依据。</p>
+      <p>深海钻探相关项目汇聚多国力量共同开展大洋海底研究。五十余年来采集的地质样品库，向世界各国科研人员开放。在数千米水深开展海底钻探，需要独有的工程技术方案。全球顶尖科研机构与工程企业携手合作，得以攻克重重技术难题。</p>
+
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a></footer>
+  </div>
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c => c.classList.toggle('active', c.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>
