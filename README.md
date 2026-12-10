@@ -13,6 +13,7 @@
 |------|------------|
 | [03-stars-navigation.html](https://olegmarkof.github.io/space-earth/03-stars-navigation.html) | По океану со звёздами |
 | [04-atlas-universe.html](https://olegmarkof.github.io/space-earth/04-atlas-universe.html) | Атлас Вселенной |
+| [07-gravity.html](https://olegmarkof.github.io/space-earth/07-gravity.html) | Гравитация |
 | [09-hazardous-neighbours.html](https://olegmarkof.github.io/space-earth/09-hazardous-neighbours.html) | Чужеземцы / Hazardous Neighbours |
 | [12-earth-moon.html](https://olegmarkof.github.io/space-earth/12-earth-moon.html) | Земля–Луна: двойная планета |
 
@@ -27,6 +28,7 @@
 ### Земля как система
 | Ссылка | Содержание |
 |------|------------|
+| [13-planetary-differentiation.html](https://olegmarkof.github.io/space-earth/13-planetary-differentiation.html) | От поверхности до центра Земли |
 | [15-earth-changing.html](https://olegmarkof.github.io/space-earth/15-earth-changing.html) | Земля — изменяющаяся система |
 | [17-mountains-sea.html](https://olegmarkof.github.io/space-earth/17-mountains-sea.html) | Когда горы были морем |
 | [20-deep-time.html](https://olegmarkof.github.io/space-earth/20-deep-time.html) | Время Земли / Геологические часы |
