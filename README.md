@@ -13,7 +13,10 @@
 |------|------------|
 | [03-stars-navigation.html](https://olegmarkof.github.io/space-earth/03-stars-navigation.html) | По океану со звёздами |
 | [04-atlas-universe.html](https://olegmarkof.github.io/space-earth/04-atlas-universe.html) | Атлас Вселенной |
+| [05-born-from-chaos.html](https://olegmarkof.github.io/space-earth/05-born-from-chaos.html) | Рождённые из хаоса |
+| [06-black-holes.html](https://olegmarkof.github.io/space-earth/06-black-holes.html) | Черные дыры |
 | [07-gravity.html](https://olegmarkof.github.io/space-earth/07-gravity.html) | Гравитация |
+| [08-galactic-year.html](https://olegmarkof.github.io/08-galactic-year.html) | Галактический год |
 | [09-hazardous-neighbours.html](https://olegmarkof.github.io/space-earth/09-hazardous-neighbours.html) | Чужеземцы / Hazardous Neighbours |
 | [12-earth-moon.html](https://olegmarkof.github.io/space-earth/12-earth-moon.html) | Земля–Луна: двойная планета |
 
