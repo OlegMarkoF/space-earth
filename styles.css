@@ -9,7 +9,9 @@
   --quote: #90e0ef;
   --card-bg: rgba(13, 33, 55, 0.85);
   --border: rgba(0, 180, 216, 0.25);
-  --font-main: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
+  --font-main:
+    'Roboto', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont,
+    sans-serif;
   --font-quote: Georgia, 'Times New Roman', serif;
 }
 
@@ -27,9 +29,17 @@ html {
 body {
   font-family: var(--font-main);
   background: var(--ocean-deep);
-  background-image: 
-    radial-gradient(ellipse at 20% 0%, rgba(0, 180, 216, 0.12) 0%, transparent 50%),
-    radial-gradient(ellipse at 80% 100%, rgba(0, 119, 182, 0.1) 0%, transparent 40%);
+  background-image:
+    radial-gradient(
+      ellipse at 20% 0%,
+      rgba(0, 180, 216, 0.12) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 80% 100%,
+      rgba(0, 119, 182, 0.1) 0%,
+      transparent 40%
+    );
   color: var(--text);
   line-height: 1.65;
   min-height: 100vh;
@@ -96,6 +106,7 @@ body {
   border-radius: 999px;
   padding: 0.25rem;
   border: 1px solid var(--border);
+  max-height: 40px;
 }
 
 .lang-btn {
@@ -104,10 +115,11 @@ body {
   color: var(--text-muted);
   font-size: 0.75rem;
   font-weight: 600;
-  padding: 0.35rem 0.7rem;
+  padding: 0.35rem 0.5rem;
   border-radius: 999px;
   cursor: pointer;
   transition: all 0.2s ease;
+  white-space: nowrap;
 }
 
 .lang-btn.active,
@@ -148,9 +160,19 @@ h3 {
   color: #fff;
 }
 
+.section-title {
+  margin: 0.9rem 0 0;
+  text-transform: uppercase;
+}
+
+.subsection-title {
+  margin: 0;
+}
+
 p {
   margin-bottom: 1rem;
   color: var(--text);
+  /* text-align: justify; */
 }
 
 .lead {
@@ -187,7 +209,8 @@ p {
   font-weight: 500;
 }
 
-ul, ol {
+ul,
+ol {
   margin: 0.75rem 0 1.25rem 1.25rem;
 }
 
@@ -219,6 +242,20 @@ li {
   display: grid;
   gap: 0.75rem;
   margin: 1rem 0;
+}
+
+.flex-center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* padding: 1.1rem 1.25rem; */
+}
+
+.flex-center img {
+  width: 100%;
+  border-radius: 22px;
+  margin-bottom: 16px;
 }
 
 .data-item {
@@ -273,4 +310,156 @@ li {
   html {
     font-size: 17px;
   }
+}
+
+table {
+  border: 1px solid var(--border);
+  border-collapse: collapse;
+  width: 100%;
+  font-family: system-ui, sans-serif;
+}
+caption {
+  text-align: left;
+  font-weight: 600;
+  padding: 8px 0;
+}
+th,
+td {
+  border-bottom: 1px solid var(--border);
+  padding: 8px 12px;
+  text-align: left;
+}
+
+tr {
+  background: var(--card-bg);
+}
+
+thead th {
+  border-bottom: 2px solid var(--border);
+}
+tbody th {
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  caption {
+    display: none;
+  }
+
+  table {
+  border: none;
+}
+
+  .currents-table thead {
+    background: var(--card-bg);
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .currents-table,
+  .currents-table tbody,
+  .currents-table tr,
+  .currents-table th,
+  .currents-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .currents-table tr {
+    margin-bottom: 1rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  }
+
+  /* Заголовок строки — название течения */
+  .currents-table tbody th {
+    font-size: 1.05rem;
+    border-bottom: 1px solid var(--border);
+    padding: 4px 0 8px;
+    margin-bottom: 4px;
+  }
+
+  /* Значения с подписями */
+  .currents-table tbody td {
+    display: flex;
+    justify-content: space-between;
+    border: none;
+    padding: 4px 0;
+    font-size: 0.95rem;
+  }
+  .currents-table tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    margin-right: 12px;
+  }
+}
+
+.exhibit-list {
+  display: grid;
+  gap: 1rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.exhibit {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.1rem 1.25rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.exhibits-link {
+  text-align: center;
+}
+
+.exhibits-link a {
+  display: inline-block;
+  padding: 0.7rem 1.15rem;
+  background: linear-gradient(135deg, #0077b6, #00b4d8);
+  color: #fff;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+  box-shadow: 0 2px 10px rgba(0, 180, 216, 0.25);
+}
+
+.back-link a {
+  color: var(--accent-soft);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.exhibit h2 {
+  margin: 0;
+  margin-bottom: 17px;
+}
+
+.exhibit-meta {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 0.15rem;
+  line-height: 1.45;
+}
+
+.exhibit-materials {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-style: italic;
+  line-height: 1.45;
+}
+
+.back-link {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  text-align: center;
 }
